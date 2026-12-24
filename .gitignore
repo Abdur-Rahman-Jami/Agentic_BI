@@ -1,0 +1,24 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Environment & Secrets
+.env
+.streamlit/secrets.toml
+
+# Local Storage, Caches & Runtime Databases
+storage/
+data/uploads/
+outputs/
+
+# Logs & OS Files
+*.log
+.DS_Store
+Thumbs.db
